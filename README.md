@@ -2,15 +2,9 @@
 
 bot whatsapp ai berbasis node.js + baileys dengan dukungan gemini, openai, openrouter, dan ollama.
 
-dokumen ini menjelaskan fitur, cara pasang, dan cara menjalankan bot 24 jam atau tidak.
-
 ---
 
-# bot whatsapp by Takamiwaa
-
 whatsapp ai bot built with node.js + baileys supporting gemini, openai, openrouter, and ollama.
-
-this document explains the features, installation, and how to run the bot 24/7 or not.
 
 ## fitur utama / main features
 
